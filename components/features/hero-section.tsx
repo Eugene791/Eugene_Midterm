@@ -73,13 +73,6 @@ export function HeroSection() {
           </Button>
         </div>
 
-        {/* Contact Info */}
-        <div className="mt-6 text-sm text-muted-foreground flex flex-col sm:flex-row justify-center items-center gap-2">
-          <span>📧 eugeneocaba47@gmail.com</span>
-          <span className="hidden sm:inline">•</span>
-          <span>📱 09667962553</span>
-        </div>
-
         {/* Socials */}
         <div className="flex justify-center gap-4 mt-6">
           <Link
