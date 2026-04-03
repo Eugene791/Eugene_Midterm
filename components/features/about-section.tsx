@@ -44,7 +44,7 @@ export function AboutSection() {
           <div className="flex justify-center lg:justify-start">
             <div className="w-64 h-80 md:w-80 md:h-96 lg:w-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-primary/20 transform hover:scale-105 transition-transform duration-300">
               <Image
-                src="/images/profile.png"
+                src="/images/projects/Profile.png"
                 alt="Eugene Ocaba"
                 width={400}
                 height={500}

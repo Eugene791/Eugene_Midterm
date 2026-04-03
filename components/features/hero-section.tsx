@@ -19,7 +19,7 @@ export function HeroSection() {
           <div className="relative">
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary/30 shadow-xl">
               <Image
-                src="/images/Profile.png"
+                src="/images/projects/Profile.png"
                 alt="Eugene Ocaba"
                 width={160}
                 height={160}
