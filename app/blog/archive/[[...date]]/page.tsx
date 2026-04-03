@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: ArchivePageProps) {
   
   if (!date || date.length === 0) {
     return {
-      title: "Blog Archive | Jaymar Yecyec",
+      title: "Blog Archive | Eugene Ocaba",
       description: "Browse all blog posts by date."
     }
   }
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: ArchivePageProps) {
   }
   
   return {
-    title: `${title} | Jaymar Yecyec`,
+    title: `${title} | Eugene Ocaba`,
     description: `Browse blog posts from the selected date.`
   }
 }

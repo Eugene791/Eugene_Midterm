@@ -15,7 +15,7 @@ export const blogPosts = [
     category: "Tutorial",
     date: "2026-03-15",
     readTime: "5 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ export const blogPosts = [
     category: "CSS",
     date: "2026-03-10",
     readTime: "8 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 3,
@@ -37,7 +37,7 @@ export const blogPosts = [
     category: "React",
     date: "2026-03-05",
     readTime: "10 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   }
 ]
 

@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 import { blogPosts, categories } from "@/lib/blog-data"
 
 export const metadata = {
-  title: "Blog | Jaymar Yecyec",
+  title: "Blog | Eugene Ocaba",
   description: "Read my latest blog posts about web development, design, and technology."
 }
 

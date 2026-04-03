@@ -17,17 +17,22 @@ const navLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-secondary/50 border-t border-border">
+    <footer className="bg-background border-t border-border">
       <div className="container mx-auto px-4 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        {/* Top Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          
           {/* Brand */}
           <div className="space-y-4">
-            <Link href="/" className="text-xl font-bold text-foreground">
-              Portfolio
-            </Link>
+            <h2 className="text-2xl font-bold text-primary">
+              Eugene Ocaba
+            </h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Building digital experiences with passion and precision. Let&apos;s create something amazing together.
+              Crafting modern web experiences with clean design and efficient code.
+              Let’s build something impactful together.
             </p>
+
             <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <Link
@@ -35,8 +40,7 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-md bg-secondary hover:bg-primary hover:text-primary-foreground transition-colors"
-                  aria-label={social.label}
+                  className="p-2 rounded-full border border-border hover:bg-primary hover:text-primary-foreground transition"
                 >
                   <social.icon className="h-4 w-4" />
                 </Link>
@@ -44,15 +48,17 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Navigation */}
           <div>
-            <h3 className="font-semibold text-foreground mb-4">Quick Links</h3>
+            <h3 className="text-sm font-semibold text-foreground mb-4 uppercase tracking-wide">
+              Navigation
+            </h3>
             <ul className="space-y-2">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                    className="text-sm text-muted-foreground hover:text-primary transition"
                   >
                     {link.label}
                   </Link>
@@ -61,30 +67,38 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contact Info */}
+          {/* Contact */}
           <div>
-            <h3 className="font-semibold text-foreground mb-4">Contact Info</h3>
+            <h3 className="text-sm font-semibold text-foreground mb-4 uppercase tracking-wide">
+              Contact
+            </h3>
             <ul className="space-y-3">
               <li className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Mail className="h-4 w-4 text-primary" />
-                <span>jaymar.yecyec@gmail.com</span>
+                <span>eugeneocaba47@gmail.com</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Phone className="h-4 w-4 text-primary" />
-                <span>09273647854</span>
+                <span>09667962553</span>
               </li>
               <li className="flex items-start gap-3 text-sm text-muted-foreground">
                 <MapPin className="h-4 w-4 text-primary mt-0.5" />
-                <span>San Miguel Cordova Cebu</span>
+                <span>Pilipog, Cordova, Cebu</span>
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-border">
-          <p className="text-center text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Jaymar Yecyec. All rights reserved.
+        {/* Bottom */}
+        <div className="mt-10 pt-6 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-xs text-muted-foreground text-center md:text-left">
+            © {new Date().getFullYear()} Eugene Ocaba. All rights reserved.
           </p>
+
+          <div className="flex gap-4 text-xs text-muted-foreground">
+            <Link href="#" className="hover:text-primary">Privacy Policy</Link>
+            <Link href="#" className="hover:text-primary">Terms of Service</Link>
+          </div>
         </div>
       </div>
     </footer>

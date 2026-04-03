@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: CategoryPageProps) {
   const categoryName = category[0] || "All"
   
   return {
-    title: `${categoryName.charAt(0).toUpperCase() + categoryName.slice(1)} Posts | Jaymar Yecyec`,
+    title: `${categoryName.charAt(0).toUpperCase() + categoryName.slice(1)} Posts | Eugene Ocaba`,
     description: `Browse all blog posts in the ${categoryName} category.`
   }
 }

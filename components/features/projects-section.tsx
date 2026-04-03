@@ -12,9 +12,9 @@ const projects = [
   {
     title: "E-Commerce Platform",
     description: "A full-featured e-commerce platform built with Next.js and Stripe integration for seamless online shopping experience.",
-    image: "/images/projects/ecommerce.jpg",
+    image: "/images/projects/e-commerce.png",
     tags: ["Next.js", "TypeScript", "Stripe", "Tailwind CSS"],
-    liveUrl: "#",
+    liveUrl: "https://jake-finalproject.vercel.app/",
     githubUrl: "#",
     category: "web"
   },
@@ -30,9 +30,9 @@ const projects = [
   {
     title: "Portfolio Website",
     description: "A modern portfolio website showcasing projects and skills with dark mode support and smooth animations.",
-    image: "/images/projects/portfolio.jpg",
+    image: "/images/projects/Portfolio.png",
     tags: ["Next.js", "Tailwind CSS", "Framer Motion"],
-    liveUrl: "#",
+    liveUrl: "https://ocabaportfolio.vercel.app/",
     githubUrl: "#",
     category: "web"
   },
@@ -83,25 +83,23 @@ export function ProjectsSection() {
   )
 
   return (
-    <section id="projects" className="py-20 bg-secondary/30">
+    <section id="projects" className="py-24 bg-gradient-to-b from-secondary/10 to-background">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="text-center mb-12">
-          <p className="text-primary font-medium mb-2">My Recent Work</p>
+        {/* Header */}
+        <div className="text-center mb-16">
+          <p className="text-primary font-medium mb-2 uppercase tracking-widest text-sm">My Recent Work</p>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">Projects</h2>
         </div>
 
         {/* Category Filter */}
-        <div className="flex justify-center gap-2 mb-8">
+        <div className="flex justify-center gap-3 mb-12 flex-wrap">
           {categories.map((category) => (
             <Button
               key={category}
               variant={activeCategory === category ? "default" : "outline"}
               size="sm"
-              onClick={() => {
-                setActiveCategory(category)
-                setCurrentPage(0)
-              }}
-              className="capitalize"
+              onClick={() => { setActiveCategory(category); setCurrentPage(0) }}
+              className="capitalize px-4 py-1 font-medium transition-all hover:scale-105"
             >
               {category}
             </Button>
@@ -109,22 +107,22 @@ export function ProjectsSection() {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {displayedProjects.map((project, index) => (
-            <Card key={index} className="overflow-hidden bg-card hover:shadow-lg transition-shadow group">
-              <div className="relative h-48 overflow-hidden">
+            <Card key={index} className="overflow-hidden bg-card shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300 rounded-3xl group">
+              <div className="relative h-56 md:h-64 overflow-hidden rounded-t-3xl">
                 <Image
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4">
                   <Link
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-2 bg-background rounded-full hover:scale-110 transition-transform"
+                    className="p-3 bg-background rounded-full hover:scale-110 transition-transform"
                     aria-label="View GitHub repository"
                   >
                     <Github className="h-5 w-5" />
@@ -133,29 +131,26 @@ export function ProjectsSection() {
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-2 bg-background rounded-full hover:scale-110 transition-transform"
+                    className="p-3 bg-background rounded-full hover:scale-110 transition-transform"
                     aria-label="View live demo"
                   >
                     <ExternalLink className="h-5 w-5" />
                   </Link>
                 </div>
               </div>
-              <CardHeader>
-                <CardTitle className="text-lg">{project.title}</CardTitle>
+
+              <CardHeader className="px-6 pt-4">
+                <CardTitle className="text-lg font-semibold">{project.title}</CardTitle>
               </CardHeader>
-              <CardContent>
-                <p className="text-sm text-muted-foreground line-clamp-2">
-                  {project.description}
-                </p>
+              
+              <CardContent className="px-6 pb-4">
+                <p className="text-sm text-muted-foreground line-clamp-3">{project.description}</p>
               </CardContent>
-              <CardFooter>
-                <div className="flex flex-wrap gap-1">
-                  {project.tags.map((tag) => (
-                    <Badge key={tag} variant="secondary" className="text-xs">
-                      {tag}
-                    </Badge>
-                  ))}
-                </div>
+
+              <CardFooter className="px-6 pb-6 flex flex-wrap gap-2">
+                {project.tags.map((tag) => (
+                  <Badge key={tag} variant="secondary" className="text-xs">{tag}</Badge>
+                ))}
               </CardFooter>
             </Card>
           ))}
@@ -163,7 +158,7 @@ export function ProjectsSection() {
 
         {/* Pagination */}
         {totalPages > 1 && (
-          <div className="flex justify-center items-center gap-4 mt-8">
+          <div className="flex justify-center items-center gap-4 mt-12">
             <Button
               variant="outline"
               size="icon"
@@ -173,9 +168,7 @@ export function ProjectsSection() {
             >
               <ChevronLeft className="h-4 w-4" />
             </Button>
-            <span className="text-sm text-muted-foreground">
-              Page {currentPage + 1} of {totalPages}
-            </span>
+            <span className="text-sm text-muted-foreground">Page {currentPage + 1} of {totalPages}</span>
             <Button
               variant="outline"
               size="icon"

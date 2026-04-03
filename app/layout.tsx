@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Jaymar Yecyec | Portfolio',
-  description: 'Personal portfolio of Jaymar Yecyec - Web Developer based in San Miguel Cordova Cebu',
+  title: 'Eugene Ocaba | Portfolio',
+  description: 'Personal portfolio of Eugene Ocaba - Web Developer based in Pilipog, Cordova, Cebu',
 }
 
 export default function RootLayout({

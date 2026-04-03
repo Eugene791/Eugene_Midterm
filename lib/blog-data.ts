@@ -63,7 +63,7 @@ Next.js 16 is a powerful framework for building modern web applications. With it
     category: "Tutorial",
     date: "2026-03-15",
     readTime: "5 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 2,
@@ -125,7 +125,7 @@ Mastering Tailwind CSS opens up endless possibilities for creating beautiful, re
     category: "CSS",
     date: "2026-03-10",
     readTime: "8 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 3,
@@ -200,7 +200,7 @@ Mastering React hooks is essential for building modern React applications. Pract
     category: "React",
     date: "2026-03-05",
     readTime: "10 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 4,
@@ -259,7 +259,7 @@ Following TypeScript best practices leads to more robust and maintainable codeba
     category: "TypeScript",
     date: "2026-02-28",
     readTime: "7 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 5,
@@ -325,7 +325,7 @@ Responsive design is no longer optional. Master these techniques to create exper
     category: "CSS",
     date: "2026-02-20",
     readTime: "6 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   },
   {
     id: 6,
@@ -379,7 +379,7 @@ Performance optimization is an ongoing process. Regularly measure and improve yo
     category: "Performance",
     date: "2026-02-15",
     readTime: "9 min read",
-    author: "Jaymar Yecyec"
+    author: "Eugene Ocaba"
   }
 ]
 

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: BlogPostPageProps) {
   }
   
   return {
-    title: `${post.title} | Jaymar Yecyec`,
+    title: `${post.title} | Eugene Ocaba`,
     description: post.excerpt
   }
 }
